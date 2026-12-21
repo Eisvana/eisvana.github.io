@@ -15,7 +15,7 @@
   },
   "devDependencies": {
     "prettier": "^3.10.3",
-    "sass": "^1.108.2",
+    "sass": "^2.1.0",
     "vue-tsc": "^3.3.14"
   }
 }
